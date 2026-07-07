@@ -13,12 +13,9 @@
 [![MongoDB](https://img.shields.io/badge/MongoDB-Atlas-green?logo=mongodb)]()
 [![License](https://img.shields.io/badge/License-MIT-purple)]()
 
-🌐 **Live Demo:** https://your-demo-link.com
+🌐 **Live Demo:** https://expiryiq-ai-958689646344.asia-southeast1.run.app/
 
-🎥 **Demo Video:** https://your-video-link.com
-
-📄 **Documentation:** https://your-documentation-link.com
-
+🎥 **Demo Video:** https://drive.google.com/file/d/1jyDV3_SL-cjHYzRdOVeNVvdGIa1Qcvps/view?usp=drive_link
 </div>
 
 ---
